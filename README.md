@@ -2,6 +2,9 @@
 
 Self-reflection engine for OpenClaw agents.
 
+![status](https://img.shields.io/badge/status-v0.1.1-blue)
+![license](https://img.shields.io/badge/license-MIT-green)
+
 Analyzes recent memory logs, detects repeated issues/success patterns, and generates **reviewable proposals** to improve agent behavior and configuration.
 
 ## Why
@@ -42,6 +45,8 @@ evolution/
 
 ## Quick start
 
+> Prerequisites: OpenClaw installed and a writable workspace.
+
 1. Copy skill:
 
 ```bash
@@ -69,6 +74,15 @@ bash skills/self-evolve/scripts/evolve_cron.sh
 ## Example proposal
 
 See `examples/proposal-example.md`.
+
+## Roadmap
+
+- [x] Analyze mode with strategy selection
+- [x] Signal collector script
+- [x] Cron wrapper
+- [ ] Apply mode helper CLI
+- [ ] Rollback helper CLI
+- [ ] Optional metrics dashboard export
 
 ## License
 
